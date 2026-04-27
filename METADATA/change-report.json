@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-pyudev",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.24.3-1",
+        "old": "0.24.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-pyudev",
+        "old": "python3-pyudev"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.24.3",
+        "old": "0.24.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "pyudev-0.24.3.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b85821f144dbd39d196a1d9dbcc98d98394a32fbea39e71e5c2726f80e8aace1",
+      "exists_in_core": true,
+      "new_sha256": "b85821f144dbd39d196a1d9dbcc98d98394a32fbea39e71e5c2726f80e8aace1",
+      "old_lock_sha256": "b85821f144dbd39d196a1d9dbcc98d98394a32fbea39e71e5c2726f80e8aace1"
+    },
+    "spec_file": "python3-pyudev.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-pyudev",
+  "run_id": "20260427T175349Z"
+}

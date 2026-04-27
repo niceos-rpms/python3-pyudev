@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pyudev"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "python3-pyudev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyudev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.24.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b85821f144dbd39d196a1d9dbcc98d98394a32fbea39e71e5c2726f80e8aace1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7fbab012fd9eda1fb8400b09cfdfd08ed785e8a3dbf8b018a274769fae7b23b1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyudev@0.24.3-1",
+      "type": "library",
+      "version": "0.24.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2e945427a21674893bb97632401db62139d91cea1ee96137cc7b07ad22198fc7"
+        }
+      ],
+      "name": "pyudev-0.24.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/c4/5c/6cc034da13830e3da123ccf9a30910bc868fa16670362f004e4b788d0df1/pyudev-0.24.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "pyudev-0.24.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "pyudev",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-pyudev"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyudev"
+        }
+      ],
+      "purl": "pkg:pypi/pyudev@0.24.3",
+      "type": "library",
+      "version": "0.24.3"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/pyudev"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "python3-pyudev",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-pyudev"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.24.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b85821f144dbd39d196a1d9dbcc98d98394a32fbea39e71e5c2726f80e8aace1"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7fbab012fd9eda1fb8400b09cfdfd08ed785e8a3dbf8b018a274769fae7b23b1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-pyudev@0.24.3-1",
+      "type": "library",
+      "version": "0.24.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

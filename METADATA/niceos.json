@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-pyudev:python3-pyudev:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-xml",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "python3",
+      "python3-six",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/pyudev@0.24.3",
+    "purl_rpm": "pkg:rpm/python3-pyudev@0.24.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "pyudev",
+      "version": "0.24.3"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7fbab012fd9eda1fb8400b09cfdfd08ed785e8a3dbf8b018a274769fae7b23b1",
+  "metadata_format": 2,
+  "package_dir": "python3-pyudev",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-pyudev.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "pyudev-0.24.3.tar.gz",
+        "gost12": "7b368cc7ee943dbb5b637afbd3f55d14618b6d2b8b47f731070471671864edfb",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "pyudev-0.24.3.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/c4/5c/6cc034da13830e3da123ccf9a30910bc868fa16670362f004e4b788d0df1/pyudev-0.24.3.tar.gz",
+        "sha256": "2e945427a21674893bb97632401db62139d91cea1ee96137cc7b07ad22198fc7",
+        "size": 55970,
+        "token": "https://files.pythonhosted.org/packages/c4/5c/6cc034da13830e3da123ccf9a30910bc868fa16670362f004e4b788d0df1/pyudev-0.24.3.tar.gz",
+        "wanted": "pyudev-0.24.3.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.24.3-1",
+    "gost12": "6ac956560a79d2825b37b9a08681420163bdb05ae9943bbd2486cb77c8de832c",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "python3-pyudev",
+    "preprocessed_sha256": "48391580f5bc3d2f957b891e88480f24f74ce06c38fa0ca6169f445a029cfe30",
+    "release": "1",
+    "sha256": "b85821f144dbd39d196a1d9dbcc98d98394a32fbea39e71e5c2726f80e8aace1",
+    "summary": "Python binding for libudev",
+    "url": "https://pypi.org/project/pyudev",
+    "version": "0.24.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}
